@@ -67,7 +67,7 @@ struct ButtonsDemo: View {
                 Link(destination: URL(string: "https://developer.apple.com/documentation/swiftui")!) {
                     Label("SwiftUI documentation", systemImage: "safari")
                 }
-                ShareLink(item: URL(string: "https://github.com/kxbuild/swift-gallery")!) {
+                ShareLink(item: URL(string: "https://github.com/ikxapp/swift-gallery")!) {
                     Label("Share this project", systemImage: "square.and.arrow.up")
                 }
             }
