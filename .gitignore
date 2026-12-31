@@ -5,5 +5,5 @@ DerivedData/
 build/
 compile_commands.json
 
-# kxbuild signing material (keep certificates out of version control)
+# kxapp signing material (keep certificates out of version control)
 keychain/

@@ -6,7 +6,7 @@
 
 15 SwiftUI demos in one app: controls, text and formatters, progress and gauges, stacks and grids, scroll views, lists, sheets and alerts, shapes and materials, SF Symbols, animation, gestures, Swift Charts, MapKit and SwiftData.<br/>
 Plain SwiftUI with no third-party packages, targeting iOS 17.<br/>
-Builds and runs on iPhone from Windows, Linux or macOS with [KXBuild](https://github.com/ikxapp/kxbuild).
+Builds and runs on iPhone from Windows, Linux or macOS with [KXApp](https://github.com/ikxapp/kxapp).
 
 <img src="docs/screenshots/home.png" width="280" alt="SwiftUI Gallery on iPhone" />
 
@@ -38,27 +38,27 @@ The home screen has search and the app follows the system light / dark mode.
 
 ## Run it on an iPhone
 
-You need KXBuild installed ([install guide](https://github.com/ikxapp/kxbuild#-install)) and [signing](https://github.com/ikxapp/kxbuild#-signing) set up.
+You need KXApp installed ([install guide](https://github.com/ikxapp/kxapp#-install)) and [signing](https://github.com/ikxapp/kxapp#-signing) set up.
 
 ```shell
 git clone https://github.com/ikxapp/swift-gallery.git
 cd swift-gallery
 
 # Build, install on the USB-connected iPhone and launch it
-kxbuild run SwiftGallery.xcodeproj
+kxapp run SwiftGallery.xcodeproj
 ```
 
-The bundle identifier is `com.kxbuild.swiftgallery`. If your provisioning profile does not cover it, switch to one of yours:
+The bundle identifier is `com.kxapp.swiftgallery`. If your provisioning profile does not cover it, switch to one of yours:
 
 ```shell
-kxbuild project add-setting --project SwiftGallery.xcodeproj --target SwiftGallery --key PRODUCT_BUNDLE_IDENTIFIER --value com.yourcompany.swiftgallery
+kxapp project add-setting --project SwiftGallery.xcodeproj --target SwiftGallery --key PRODUCT_BUNDLE_IDENTIFIER --value com.yourcompany.swiftgallery
 ```
 
 To open one demo right away, pass its id as a launch argument, for example `--args "-demo charts"`. The ids are the cases of `Demo` in [ContentView.swift](SwiftGallery/ContentView.swift).
 
 ### In VS Code
 
-Install the KXBuild extension, open this folder, pick the iPhone in the KXBuild view and press F5 to build, install and debug with breakpoints. Code completion works before the first build.
+Install the KXApp extension, open this folder, pick the iPhone in the KXApp view and press F5 to build, install and debug with breakpoints. Code completion works before the first build.
 
 ## Project layout
 
@@ -76,14 +76,14 @@ The `SwiftGallery` folder is a synchronized group, so new Swift files in it are 
 
 ## Related repositories
 
-- [**KXBuild**](https://github.com/ikxapp/kxbuild): build, run and publish iOS apps from Windows, Linux or macOS, on the command line or in VS Code
+- [**KXApp**](https://github.com/ikxapp/kxapp): build, run and publish iOS apps from Windows, Linux or macOS, on the command line or in VS Code
 - [UIKit Gallery (Objective-C)](https://github.com/ikxapp/objc-gallery): 14 UIKit demos in Objective-C, every view built in code
 - [Flutter Gallery](https://github.com/ikxapp/flutter-gallery): Material and Cupertino widgets plus four complete sample apps
 - [React Native Gallery](https://github.com/ikxapp/react-native-gallery): 16 demos of React Native's built-in components and APIs
 - [Expo Gallery](https://github.com/ikxapp/expo-gallery): 22 Expo SDK modules: camera, sensors, location, SQLite and more
 - [Godot Gallery](https://github.com/ikxapp/godot-gallery): 10 Godot 4 demos exported to iOS
 - [Unity Gallery](https://github.com/ikxapp/unity-gallery): 10 Unity 6 demos exported to iOS
-- [KXBuild App Templates](https://github.com/ikxapp/kxbuild-app-templates): Project and target templates for `kxbuild project create` and `add-target`
+- [KXApp App Templates](https://github.com/ikxapp/kxapp-app-templates): Project and target templates for `kxapp project create` and `add-target`
 
 ## License
 

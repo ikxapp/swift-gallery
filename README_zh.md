@@ -6,7 +6,7 @@
 
 一个应用里集中展示 15 个 SwiftUI 示例：控件、文本与格式化、进度与仪表、堆栈与网格、滚动视图、列表、弹层与提醒、图形与材质、SF Symbols、动画、手势、Swift Charts、MapKit 和 SwiftData。<br/>
 纯 SwiftUI 实现，不依赖第三方包，最低支持 iOS 17。<br/>
-在 Windows、Linux、macOS 上用 [KXBuild](https://github.com/ikxapp/kxbuild) 即可编译并安装到 iPhone 上运行。
+在 Windows、Linux、macOS 上用 [KXApp](https://github.com/ikxapp/kxapp) 即可编译并安装到 iPhone 上运行。
 
 <img src="docs/screenshots/home.png" width="280" alt="SwiftUI Gallery 运行在 iPhone 上" />
 
@@ -38,27 +38,27 @@
 
 ## 在 iPhone 上运行
 
-准备：已安装 KXBuild（[安装说明](https://github.com/ikxapp/kxbuild/blob/main/README_zh.md)），并配置好[签名](https://github.com/ikxapp/kxbuild/blob/main/README_zh.md)。
+准备：已安装 KXApp（[安装说明](https://github.com/ikxapp/kxapp/blob/main/README_zh.md)），并配置好[签名](https://github.com/ikxapp/kxapp/blob/main/README_zh.md)。
 
 ```shell
 git clone https://github.com/ikxapp/swift-gallery.git
 cd swift-gallery
 
 # 编译，安装到 USB 连接的 iPhone 并启动
-kxbuild run SwiftGallery.xcodeproj
+kxapp run SwiftGallery.xcodeproj
 ```
 
-Bundle ID 是 `com.kxbuild.swiftgallery`。如果你的描述文件不包含它，换成你自己的：
+Bundle ID 是 `com.kxapp.swiftgallery`。如果你的描述文件不包含它，换成你自己的：
 
 ```shell
-kxbuild project add-setting --project SwiftGallery.xcodeproj --target SwiftGallery --key PRODUCT_BUNDLE_IDENTIFIER --value com.yourcompany.swiftgallery
+kxapp project add-setting --project SwiftGallery.xcodeproj --target SwiftGallery --key PRODUCT_BUNDLE_IDENTIFIER --value com.yourcompany.swiftgallery
 ```
 
 想启动后直接打开某个示例，把它的 id 作为启动参数传入，例如 `--args "-demo charts"`。全部 id 是 [ContentView.swift](SwiftGallery/ContentView.swift) 里 `Demo` 枚举的各个 case。
 
 ### 在 VS Code 里开发
 
-安装 KXBuild 扩展，打开本目录，在 KXBuild 视图里选中 iPhone 后按 F5，即可编译、安装并带断点调试。首次编译前就有代码补全。
+安装 KXApp 扩展，打开本目录，在 KXApp 视图里选中 iPhone 后按 F5，即可编译、安装并带断点调试。首次编译前就有代码补全。
 
 ## 目录结构
 
@@ -76,14 +76,14 @@ SwiftGallery/
 
 ## 相关仓库
 
-- [**KXBuild**](https://github.com/ikxapp/kxbuild)：在 Windows、Linux、macOS 上编译、运行、发布 iOS App 的命令行工具和 VS Code 插件
+- [**KXApp**](https://github.com/ikxapp/kxapp)：在 Windows、Linux、macOS 上编译、运行、发布 iOS App 的命令行工具和 VS Code 插件
 - [UIKit Gallery（Objective-C）](https://github.com/ikxapp/objc-gallery)：14 个 Objective-C 编写的 UIKit 示例，所有视图都在代码里创建
 - [Flutter Gallery](https://github.com/ikxapp/flutter-gallery)：Material 与 Cupertino 组件，外加四个完整示例应用
 - [React Native Gallery](https://github.com/ikxapp/react-native-gallery)：16 个 React Native 内置组件与 API 示例
 - [Expo Gallery](https://github.com/ikxapp/expo-gallery)：22 个 Expo SDK 模块：相机、传感器、定位、SQLite 等
 - [Godot Gallery](https://github.com/ikxapp/godot-gallery)：10 个 Godot 4 示例，导出为 iOS 工程
 - [Unity Gallery](https://github.com/ikxapp/unity-gallery)：10 个 Unity 6 示例，导出为 iOS 工程
-- [KXBuild 应用模板](https://github.com/ikxapp/kxbuild-app-templates)：`kxbuild project create` 和 `add-target` 使用的项目与 target 模板，欢迎贡献
+- [KXApp 应用模板](https://github.com/ikxapp/kxapp-app-templates)：`kxapp project create` 和 `add-target` 使用的项目与 target 模板，欢迎贡献
 
 ## 许可证
 
